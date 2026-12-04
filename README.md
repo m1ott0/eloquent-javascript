@@ -15,7 +15,7 @@ This repository documents my progress through the book, helping me strengthen my
 
 - [X] Chapter 2 — Program Structure
 - [X] Chapter 3 — Functions
-- [ ] Chapter 4 — Data Structures: Objects and Arrays
+- [X] Chapter 4 — Data Structures: Objects and Arrays
 - [ ] Chapter 5 — Higher-Order Functions
 - [ ] Chapter 6 — The Secret Life of Objects
 - [ ] Chapter 7 — Project: A Robot
